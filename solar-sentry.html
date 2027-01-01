@@ -58,23 +58,51 @@
         }
         @keyframes scan-edge { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.8; } }
     </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
 </head>
-<body class="bg-dark-bg text-gray-300 selection:bg-brand-blue selection:text-dark-bg overflow-x-hidden">
+<body class="bg-dark-bg text-gray-300 selection:bg-brand-blue selection:text-dark-bg overflow-x-hidden site-theme legacy-page">
 
-    <header class="bg-dark-card/90 backdrop-blur-md border-b border-industrial-border fixed top-0 w-full z-50">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="index.html" class="bg-white p-1 rounded-md">
-                <img src="caprock logo transparent BG 2.png" alt="Caprock" class="h-8">
+        <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="header">
+        <div class="wrap site-header-inner">
+            <a class="brand" href="/">
+                <img src="caprock logo transparent BG 2.png" alt="Caprock Technology Group Logo" width="929" height="202">
             </a>
-            <nav class="hidden lg:flex items-center gap-8 text-[10px] font-black uppercase tracking-widest">
-                <a href="#specs" class="hover:text-brand-blue transition-colors">Tactical Specs</a>
-                <a href="#roi" class="hover:text-brand-blue transition-colors">Ownership ROI</a>
-                <a href="#assessment" class="text-brand-blue border border-brand-blue/30 px-4 py-2 hover:bg-brand-blue hover:text-dark-bg transition-all">Check Availability</a>
+            <nav class="nav-desktop" aria-label="Primary">
+                <a href="index.html#services">Services</a>
+                <a href="web-design.html">Web Design</a>
+                <a href="security-cameras.html">Surveillance</a>
+                <a href="recovery.html">AI Receptionist</a>
+                <a href="about.html">About</a>
+                <a href="blog.html">Blog</a>
+                <a href="/support" target="_blank" rel="noopener">Client Login</a>
             </nav>
+            <div class="header-actions">
+                <a class="phone-link" href="tel:806-400-6842">(806) 400-6842</a>
+                <a class="btn btn-primary" href="index.html#contact">Get in touch</a>
+                <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-mobile" aria-label="Open menu"><span></span></button>
+            </div>
         </div>
+        <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile">
+            <a href="index.html#services">Services</a>
+            <a href="web-design.html">Web Design</a>
+            <a href="security-cameras.html">Surveillance</a>
+            <a href="recovery.html">AI Receptionist</a>
+            <a href="about.html">About</a>
+            <a href="partners.html">Partners</a>
+            <a href="index.html#pricing">Memberships</a>
+            <a href="blog.html">Blog</a>
+            <a href="/support" target="_blank" rel="noopener">Client Login</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
     </header>
+    <button id="mobile-menu-button" type="button" hidden></button>
+    <div id="mobile-menu" hidden></div>
 
-    <main class="pt-16">
+    <main id="main" class="pt-16">
         <section class="relative min-h-[85vh] flex items-center justify-center py-12 overflow-hidden">
             <div class="container mx-auto px-6 relative z-20">
                 <div class="text-center mb-10">
@@ -195,11 +223,43 @@
         </section>
     </main>
 
-    <footer class="py-12 bg-dark-bg border-t border-industrial-border text-center">
-        <p class="text-[9px] font-mono text-gray-600 uppercase tracking-[0.5em] font-bold">
-            &copy; 2026 Caprock Technology Group // Amarillo, TX // Tactical Infrastructure
-        </p>
+        <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div>
+                <a class="footer-logo" href="/">
+                    <img src="caprock logo transparent BG 2.png" alt="Caprock Tech" width="929" height="202">
+                </a>
+                <p>Your strategic technology partner in the Texas Panhandle.</p>
+                <p><a href="https://www.facebook.com/caprocktech/" target="_blank" rel="noopener noreferrer">Facebook</a> | <a href="https://www.linkedin.com/company/caprocktech" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+            </div>
+            <div>
+                <h3>Services</h3>
+                <p><a href="index.html#pricing">Managed IT</a></p>
+                <p><a href="web-design.html">Web design</a></p>
+                <p><a href="security-cameras.html">Surveillance</a></p>
+                <p><a href="recovery.html">AI Receptionist</a></p>
+            </div>
+            <div>
+                <h3>Company</h3>
+                <p><a href="about.html">About</a></p>
+                <p><a href="partners.html">Partners</a></p>
+                <p><a href="blog.html">Blog</a></p>
+                <p><a href="onboarding.html">Onboarding</a></p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Amarillo, Texas</p>
+                <p><a href="tel:806-400-6842">(806) 400-6842</a></p>
+                <p><a href="mailto:info@caprocktech.com">info@caprocktech.com</a></p>
+                <p><a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a> | <a href="sms-disclosure.html">SMS</a></p>
+            </div>
+        </div>
+        <div class="wrap footer-bottom">
+            <p>&copy; <span id="year">2027</span> Caprock Technology Group, LLC. Amarillo, Texas.</p>
+        </div>
     </footer>
 
+    <script src="site.js"></script>
+    <script src="chat-widget.js"></script>
 </body>
 </html>

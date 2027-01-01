@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Caprock Operations - MSA & Onboarding</title>
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -98,13 +98,19 @@
         .avoid-break { page-break-inside: avoid; margin-bottom: 12px; }
         .html2pdf__page-break { height: 0; page-break-before: always; border: none; margin: 0; padding: 0; }
     </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
 </head>
-<body class="min-h-screen flex flex-col">
+<body class="min-h-screen flex flex-col tool-page">
 
     <!-- Navbar -->
     <nav class="bg-brand-card border-b border-brand-border px-6 py-4 flex justify-between items-center">
         <div class="flex items-center gap-3">
-            <i class="fas fa-file-contract text-brand-accent text-2xl"></i>
+            <a href="/" class="inline-flex items-center bg-white rounded-md px-2 py-1">
+                <img src="caprock logo transparent BG 2.png" alt="Caprock Technology Group Logo" width="929" height="202" style="height:36px;width:auto;">
+            </a>
             <span class="font-bold text-white tracking-widest uppercase">Caprock Ops: MSA Generator</span>
         </div>
     </nav>
@@ -504,7 +510,7 @@
             </div>
 
             <div style="text-align: center; margin-top: 30px; font-size: 9px; color: #9ca3af; border-top: 1px solid #e5e7eb; padding-top: 10px;">
-                Phone: (806) 316-5070 | Email: support@caprocktech.com | Web: www.caprocktech.com
+                Phone: (806) 400-6842 | Email: support@caprocktech.com | Web: www.caprocktech.com
             </div>
 
         </div>
@@ -802,5 +808,7 @@
         // Init calculations
         calculateTotal();
     </script>
+    <script src="site.js"></script>
+    <script src="chat-widget.js"></script>
 </body>
 </html>

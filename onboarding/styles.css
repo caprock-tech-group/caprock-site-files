@@ -1,5 +1,10 @@
 *{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#0b1220;color:#e5e7eb}
 .app-header{padding:24px 16px;background:#0f172a;border-bottom:1px solid #1f2937}
+@media (max-width:640px){
+  .toolbar{flex-wrap:wrap}
+  .container{padding:0 12px 140px}
+  input,textarea,select{font-size:16px}
+}
 .app-header h1{margin:0;font-size:20px;letter-spacing:.5px}
 .subtitle{margin:4px 0 0;color:#94a3b8}
 .status-row{margin-top:8px;display:flex;gap:8px}

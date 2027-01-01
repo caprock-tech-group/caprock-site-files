@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Site Vulnerability Assessment Platform</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- FontAwesome -->
@@ -146,8 +146,12 @@
         .pdf-box { border: 1px solid #e5e7eb; padding: 15px; border-radius: 4px; }
         .pdf-alert { background-color: #fef2f2; border: 1px solid #fca5a5; color: #991b1b; padding: 10px; border-radius: 4px; }
     </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
 </head>
-<body class="min-h-screen flex flex-col p-2 md:p-4 max-w-5xl mx-auto">
+<body class="min-h-screen flex flex-col p-2 md:p-4 max-w-5xl mx-auto tool-page">
 
     <!-- TOP HEADER -->
     <header class="flex justify-between items-center bg-ops-panel border-b-2 border-ops-border p-4 rounded-t-lg mb-4 shadow-lg">
@@ -429,7 +433,7 @@
              <div class="mt-8 p-4 bg-gray-100 rounded border border-gray-200 text-center">
                 <h4 class="text-xs font-bold text-gray-500 uppercase mb-1">For Immediate Remediation Support</h4>
                 <div class="text-lg font-bold text-gray-900">Caprock Technology Group</div>
-                <div class="text-xl font-black text-blue-600 mt-1">806-316-5070</div>
+                <div class="text-xl font-black text-blue-600 mt-1">806-400-6842</div>
             </div>
 
             <div class="mt-8 pt-4 border-t border-gray-200 flex justify-between items-center text-[10px] text-gray-400 uppercase font-mono">
@@ -558,7 +562,7 @@ Immediate ROI: Active Deterrence (Sirens/Strobes) mitigates the ${responseTime} 
 [SITE SECURITY AUDIT - SUMMARY]
 DATE: ${today}
 PREPARED BY: CAPROCK TECHNOLOGY GROUP
-CONTACT: 806-316-5070
+CONTACT: 806-400-6842
 
 RISK LEVEL: ${riskLabel} (${score})
 ESTIMATED EXPOSURE (QTR): ${exposure}
@@ -681,5 +685,7 @@ ${recommendation}
 
         window.onload = loadState;
     </script>
+    <script src="site.js"></script>
+    <script src="chat-widget.js"></script>
 </body>
 </html>

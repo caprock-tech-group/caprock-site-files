@@ -56,8 +56,8 @@ exports.handler = async function(event, context) {
         color = 4906624; // Green/Blue
     }
     else if (netlifyFormName === 'recovery-lead') {
-        title = "📞 RECOVERY OP: Missed-Call Scan";
-        typeLabel = "Missed-Call Recovery Scan";
+        title = "AI Receptionist demo request";
+        typeLabel = "AI Receptionist free demo";
         color = 16753920; // Safety Orange (Urgency)
         // This form asks for Company, not a message
         detailsField = `Target Company: ${data.company || "Not Specified"}`;
