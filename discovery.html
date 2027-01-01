@@ -13,8 +13,12 @@
         .btn-primary { background-color: #4ade80; color: #0f172a; font-weight: 900; }
         #pdf-render { width: 8.5in; background: white; color: #1e293b; padding: 40px; box-sizing: border-box; }
     </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
 </head>
-<body class="p-4 md:p-8">
+<body class="p-4 md:p-8 tool-page">
     <div class="max-w-5xl mx-auto">
         <div class="flex justify-between items-center mb-8 border-b border-slate-700 pb-4">
             <div class="text-2xl font-black uppercase tracking-tighter">CAPROCK <span class="accent-text">COMMAND CENTER</span></div>
@@ -150,5 +154,7 @@
         }
         updateCalc();
     </script>
+    <script src="site.js"></script>
+    <script src="chat-widget.js"></script>
 </body>
 </html>

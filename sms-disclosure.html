@@ -39,24 +39,52 @@
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
     </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
 </head>
-<body class="bg-dark-bg text-gray-300">
+<body class="bg-dark-bg text-gray-300 site-theme legacy-page">
 
     <!-- Header (Simplified) -->
-     <header id="header" class="bg-dark-card text-white fixed top-0 left-0 right-0 z-50 border-b border-industrial-border">
-        <div class="container mx-auto px-6 py-4">
-            <div class="flex items-center justify-between">
-                <a href="/" class="inline-block bg-gray-200 p-1 rounded-md">
-                    <img src="caprock logo transparent BG 2.png" alt="Caprock Technology Group Logo" class="h-12">
-                </a>
-                <a href="/" class="text-sm font-bold text-gray-400 hover:text-brand-blue transition-colors uppercase tracking-widest">
-                    &larr; Return to Home
-                </a>
+         <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="header">
+        <div class="wrap site-header-inner">
+            <a class="brand" href="/">
+                <img src="caprock logo transparent BG 2.png" alt="Caprock Technology Group Logo" width="929" height="202">
+            </a>
+            <nav class="nav-desktop" aria-label="Primary">
+                <a href="index.html#services">Services</a>
+                <a href="web-design.html">Web Design</a>
+                <a href="security-cameras.html">Surveillance</a>
+                <a href="recovery.html">Call Recovery</a>
+                <a href="about.html">About</a>
+                <a href="blog.html">Blog</a>
+                <a href="/support" target="_blank" rel="noopener">Client Login</a>
+            </nav>
+            <div class="header-actions">
+                <a class="phone-link" href="tel:806-316-5070">(806) 316-5070</a>
+                <a class="btn btn-primary" href="index.html#contact">Get in touch</a>
+                <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-mobile" aria-label="Open menu"><span></span></button>
             </div>
         </div>
+        <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile">
+            <a href="index.html#services">Services</a>
+            <a href="web-design.html">Web Design</a>
+            <a href="security-cameras.html">Surveillance</a>
+            <a href="recovery.html">Call Recovery</a>
+            <a href="about.html">About</a>
+            <a href="partners.html">Partners</a>
+            <a href="index.html#pricing">Memberships</a>
+            <a href="blog.html">Blog</a>
+            <a href="/support" target="_blank" rel="noopener">Client Login</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
     </header>
+    <button id="mobile-menu-button" type="button" hidden></button>
+    <div id="mobile-menu" hidden></div>
 
-    <main class="pt-32 pb-20">
+    <main id="main" class="pt-32 pb-20">
         <div class="container mx-auto px-6">
             <div class="max-w-3xl mx-auto">
                 <div class="glass-card p-8 md:p-12 rounded-sm border border-industrial-border">
@@ -103,11 +131,43 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-dark-bg border-t border-industrial-border text-gray-500 py-12">
-        <div class="container mx-auto px-6 text-center">
-            <p class="text-[10px] uppercase tracking-[0.4em] font-mono">&copy; 2025 Caprock Technology Group, LLC.</p>
+        <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div>
+                <a class="footer-logo" href="/">
+                    <img src="caprock logo transparent BG 2.png" alt="Caprock Tech" width="929" height="202">
+                </a>
+                <p>Your strategic technology partner in the Texas Panhandle.</p>
+                <p><a href="https://www.facebook.com/caprocktech/" target="_blank" rel="noopener noreferrer">Facebook</a> | <a href="https://www.linkedin.com/company/caprocktech" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+            </div>
+            <div>
+                <h3>Services</h3>
+                <p><a href="index.html#pricing">Managed IT</a></p>
+                <p><a href="web-design.html">Web design</a></p>
+                <p><a href="security-cameras.html">Surveillance</a></p>
+                <p><a href="recovery.html">Call recovery</a></p>
+            </div>
+            <div>
+                <h3>Company</h3>
+                <p><a href="about.html">About</a></p>
+                <p><a href="partners.html">Partners</a></p>
+                <p><a href="blog.html">Blog</a></p>
+                <p><a href="onboarding.html">Onboarding</a></p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Amarillo, Texas</p>
+                <p><a href="tel:806-316-5070">(806) 316-5070</a></p>
+                <p><a href="mailto:info@caprocktech.com">info@caprocktech.com</a></p>
+                <p><a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a> | <a href="sms-disclosure.html">SMS</a></p>
+            </div>
+        </div>
+        <div class="wrap footer-bottom">
+            <p>&copy; <span id="year">2027</span> Caprock Technology Group, LLC. Amarillo, Texas.</p>
         </div>
     </footer>
 
+    <script src="site.js"></script>
+    <script src="chat-widget.js"></script>
 </body>
 </html>

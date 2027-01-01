@@ -30,8 +30,12 @@
         .step-content.active { display: block; animation: fadeInUp 0.4s ease-out; }
         @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
     </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
 </head>
-<body class="min-h-screen risk-gradient pb-24">
+<body class="min-h-screen risk-gradient pb-24 tool-page">
 
     <header class="border-b border-industrial-border bg-dark-card/80 sticky top-0 z-50 backdrop-blur-md">
         <div class="container mx-auto px-4 py-4 flex justify-between items-center">
@@ -271,5 +275,7 @@
             doc.save(`Caprock-Strategic-Audit-${biz.replace(/\s+/g, '-')}.pdf`);
         }
     </script>
+    <script src="site.js"></script>
+    <script src="chat-widget.js"></script>
 </body>
 </html>

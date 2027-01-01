@@ -78,15 +78,13 @@ async function buildBlog() {
     let latestPostsHtml = '';
     validPosts.slice(0, 3).forEach(post => {
         latestPostsHtml += `
-            <div class="glass-card rounded-xl overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+            <article class="card post-card">
                 <a href="${post.slug}.html">
-                    <img class="h-56 w-full object-cover" src="${post.featuredImage}" alt="${post.featuredImageAlt}">
-                    <div class="p-6">
-                        <p class="text-sm text-gray-400">${post.publicationDate.toLocaleDateString('en-US', { timeZone: 'America/Chicago', year: 'numeric', month: 'long', day: 'numeric' })}</p>
-                        <h3 class="mt-2 text-xl font-bold text-white">${post.title}</h3>
-                    </div>
+                    <img src="${post.featuredImage}" alt="${post.featuredImageAlt}">
+                    <p>${post.publicationDate.toLocaleDateString('en-US', { timeZone: 'America/Chicago', year: 'numeric', month: 'long', day: 'numeric' })}</p>
+                    <h3>${post.title}</h3>
                 </a>
-            </div>`;
+            </article>`;
     });
 
     return { posts: validPosts, latestPostsHtml };
@@ -173,15 +171,13 @@ async function main() {
 
         // Add to main blog list
         blogListHtml += `
-            <div class="glass-card rounded-xl overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+            <article class="card post-card">
                 <a href="${post.slug}.html">
-                    <img class="h-56 w-full object-cover" src="${post.featuredImage}" alt="${post.featuredImageAlt}">
-                    <div class="p-6">
-                         <p class="text-sm text-gray-400">${post.publicationDate.toLocaleDateString('en-US', { timeZone: 'America/Chicago', year: 'numeric', month: 'long', day: 'numeric' })}</p>
-                        <h3 class="mt-2 text-xl font-bold text-white">${post.title}</h3>
-                    </div>
+                    <img src="${post.featuredImage}" alt="${post.featuredImageAlt}">
+                    <p>${post.publicationDate.toLocaleDateString('en-US', { timeZone: 'America/Chicago', year: 'numeric', month: 'long', day: 'numeric' })}</p>
+                    <h3>${post.title}</h3>
                 </a>
-            </div>`;
+            </article>`;
     });
     const finalBlogPageHtml = blogTemplate.replace('{{BLOG_POSTS_LIST}}', blogListHtml);
     fs.writeFileSync(path.join(BUILD_DIR, 'blog.html'), finalBlogPageHtml);
@@ -199,14 +195,12 @@ async function main() {
 
         // Add to main video list
         videoListHtml += `
-            <div class="glass-card rounded-xl overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+            <article class="card post-card">
                 <a href="video-${video.id}.html">
-                    <img class="w-full object-cover" src="${video.thumbnail}" alt="${video.title}">
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-white">${video.title}</h3>
-                    </div>
+                    <img src="${video.thumbnail}" alt="${video.title}">
+                    <h3>${video.title}</h3>
                 </a>
-            </div>`;
+            </article>`;
     });
     const finalVideosPageHtml = videosTemplate.replace('{{VIDEOS_LIST}}', videoListHtml || '<p class="text-center col-span-full">No videos found. Check back soon!</p>');
     fs.writeFileSync(path.join(BUILD_DIR, 'videos.html'), finalVideosPageHtml);

@@ -36,47 +36,52 @@
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
     </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
 </head>
-<body class="bg-dark-bg text-gray-300">
+<body class="bg-dark-bg text-gray-300 site-theme legacy-page">
 
     <!-- Header & Navigation -->
-     <header id="header" class="bg-dark-card text-white fixed top-0 left-0 right-0 z-50 transition-all duration-300">
-        <div class="container mx-auto px-6 py-4">
-            <div class="flex items-center justify-between">
-                <a href="/" class="flex items-center space-x-4">
-                    <div class="bg-gray-200 p-1 rounded-md">
-                        <img src="caprock logo transparent BG 2.png" alt="Caprock Technology Group Logo" class="h-12">
-                    </div>
-                    <span class="text-xl font-bold text-gray-300">Employee Portal</span>
-                </a>
-                <div class="hidden md:flex items-center space-x-8">
-                    <nav class="flex items-center space-x-8">
-                        <a href="portal.html" class="text-brand-blue font-semibold">Dashboard</a>
-                        <a href="#" class="hover:text-brand-blue transition-colors">Knowledge Base</a>
-                        <a href="#" class="hover:text-brand-blue transition-colors">Clients</a>
-                        <a href="/" class="hover:text-brand-blue transition-colors">Main Site</a>
-                    </nav>
-                     <!-- Login/Logout Button -->
-                    <div data-netlify-identity-button></div>
-                </div>
-                <div class="md:hidden flex items-center space-x-4">
-                    <button id="mobile-menu-button" class="text-gray-300 hover:text-brand-blue">
-                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" /></svg>
-                    </button>
-                </div>
+         <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="header">
+        <div class="wrap site-header-inner">
+            <a class="brand" href="/">
+                <img src="caprock logo transparent BG 2.png" alt="Caprock Technology Group Logo" width="929" height="202">
+            </a>
+            <nav class="nav-desktop" aria-label="Primary">
+                <a href="index.html#services">Services</a>
+                <a href="web-design.html">Web Design</a>
+                <a href="security-cameras.html">Surveillance</a>
+                <a href="recovery.html">Call Recovery</a>
+                <a href="about.html">About</a>
+                <a href="blog.html">Blog</a>
+                <a href="/support" target="_blank" rel="noopener">Client Login</a>
+            </nav>
+            <div class="header-actions">
+                <a class="phone-link" href="tel:806-316-5070">(806) 316-5070</a>
+                <a class="btn btn-primary" href="index.html#contact">Get in touch</a>
+                <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-mobile" aria-label="Open menu"><span></span></button>
             </div>
         </div>
-        <div id="mobile-menu" class="hidden md:hidden glass-card px-6 pb-4">
-            <nav class="flex flex-col space-y-4 text-center">
-                <a href="portal.html" class="mobile-nav-link text-brand-blue font-semibold py-2">Dashboard</a>
-                <a href="#" class="mobile-nav-link hover:text-brand-blue py-2">Knowledge Base</a>
-                <a href="#" class="mobile-nav-link hover:text-brand-blue py-2">Clients</a>
-                <a href="/" class="mobile-nav-link hover:text-brand-blue py-2">Main Site</a>
-                 <div data-netlify-identity-button class="mt-4"></div>
-            </nav>
-        </div>
+        <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile">
+            <a href="index.html#services">Services</a>
+            <a href="web-design.html">Web Design</a>
+            <a href="security-cameras.html">Surveillance</a>
+            <a href="recovery.html">Call Recovery</a>
+            <a href="about.html">About</a>
+            <a href="partners.html">Partners</a>
+            <a href="index.html#pricing">Memberships</a>
+            <a href="blog.html">Blog</a>
+            <a href="/support" target="_blank" rel="noopener">Client Login</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
     </header>
+    <button id="mobile-menu-button" type="button" hidden></button>
+    <div id="mobile-menu" hidden></div>
 
+    <div class="wrap" style="padding-top:16px;"><div data-netlify-identity-button></div></div>
     <!-- This section is shown to logged-out users -->
     <div id="login-prompt" class="min-h-screen flex items-center justify-center text-center">
         <div>
@@ -196,9 +201,11 @@
         // Mobile menu toggle
         const mobileMenuButton = document.getElementById('mobile-menu-button');
         const mobileMenu = document.getElementById('mobile-menu');
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
         const mobileMenuLinks = document.querySelectorAll('.mobile-nav-link');
         mobileMenuLinks.forEach(link => {
             link.addEventListener('click', () => {
@@ -246,6 +253,43 @@
             }
         });
     </script>
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div>
+                <a class="footer-logo" href="/">
+                    <img src="caprock logo transparent BG 2.png" alt="Caprock Tech" width="929" height="202">
+                </a>
+                <p>Your strategic technology partner in the Texas Panhandle.</p>
+                <p><a href="https://www.facebook.com/caprocktech/" target="_blank" rel="noopener noreferrer">Facebook</a> | <a href="https://www.linkedin.com/company/caprocktech" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+            </div>
+            <div>
+                <h3>Services</h3>
+                <p><a href="index.html#pricing">Managed IT</a></p>
+                <p><a href="web-design.html">Web design</a></p>
+                <p><a href="security-cameras.html">Surveillance</a></p>
+                <p><a href="recovery.html">Call recovery</a></p>
+            </div>
+            <div>
+                <h3>Company</h3>
+                <p><a href="about.html">About</a></p>
+                <p><a href="partners.html">Partners</a></p>
+                <p><a href="blog.html">Blog</a></p>
+                <p><a href="onboarding.html">Onboarding</a></p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Amarillo, Texas</p>
+                <p><a href="tel:806-316-5070">(806) 316-5070</a></p>
+                <p><a href="mailto:info@caprocktech.com">info@caprocktech.com</a></p>
+                <p><a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a> | <a href="sms-disclosure.html">SMS</a></p>
+            </div>
+        </div>
+        <div class="wrap footer-bottom">
+            <p>&copy; <span id="year">2027</span> Caprock Technology Group, LLC. Amarillo, Texas.</p>
+        </div>
+    </footer>
+    <script src="site.js"></script>
+    <script src="chat-widget.js"></script>
 </body>
 </html>
 
