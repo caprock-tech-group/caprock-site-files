@@ -1,86 +1,25 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Missed-Call Recovery System | Caprock Technology Group</title>
-    <meta name="description" content="Recover missed calls in under 60 seconds. Purpose-built revenue recovery for Restoration, HVAC, Plumbing, and Electrical contractors in the Texas Panhandle.">
+    <title>AI Receptionist | Caprock Technology Group</title>
+    <meta name="description" content="When your business can't pick up, Caprock's AI Receptionist answers as your business, 24/7. Get a free demo number and hear what your customers would hear.">
     <link rel="icon" type="image/png" href="caprock logo transparent BG 1.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        'brand-blue': '#4ade80',
-                        'brand-green': '#65a30d',
-                        'dark-bg': '#0f172a',
-                        'dark-card': '#1e293b',
-                        'industrial-border': '#334155',
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    },
-                    animation: {
-                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
-                    },
-                    keyframes: {
-                        fadeInUp: {
-                            '0%': { opacity: '0', transform: 'translateY(20px)' },
-                            '100%': { opacity: '1', transform: 'translateY(0)' },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        .glass-card {
-            background: rgba(30, 41, 59, 0.7);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        .animated-section { opacity: 0; }
-        .is-visible { animation: fadeInUp 0.8s ease-out forwards; }
-        /* Custom Range Slider Styling */
-        input[type=range] {
-            -webkit-appearance: none; 
-            background: transparent; 
-        }
-        input[type=range]::-webkit-slider-thumb {
-            -webkit-appearance: none;
-            height: 20px;
-            width: 20px;
-            border-radius: 50%;
-            background: #4ade80;
-            cursor: pointer;
-            margin-top: -8px; 
-            box-shadow: 0 0 10px rgba(74, 222, 128, 0.5);
-        }
-        input[type=range]::-webkit-slider-runnable-track {
-            width: 100%;
-            height: 4px;
-            cursor: pointer;
-            background: #334155;
-            border-radius: 2px;
-        }
-    </style>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="site.css">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5CE6ER2YGR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-5CE6ER2YGR');
+    </script>
 </head>
-<body class="bg-dark-bg text-gray-300 site-theme legacy-page">
-
-    <!-- Header -->
-        <a class="skip-link" href="#main">Skip to content</a>
+<body class="site-theme">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" id="header">
         <div class="wrap site-header-inner">
             <a class="brand" href="/">
@@ -90,14 +29,14 @@
                 <a href="index.html#services">Services</a>
                 <a href="web-design.html">Web Design</a>
                 <a href="security-cameras.html">Surveillance</a>
-                <a href="recovery.html">Call Recovery</a>
+                <a href="recovery.html" aria-current="page">AI Receptionist</a>
                 <a href="about.html">About</a>
                 <a href="blog.html">Blog</a>
                 <a href="/support" target="_blank" rel="noopener">Client Login</a>
             </nav>
             <div class="header-actions">
                 <a class="phone-link" href="tel:806-400-6842">(806) 400-6842</a>
-                <a class="btn btn-primary" href="index.html#contact">Get in touch</a>
+                <a class="btn btn-primary" href="index.html?service=ai-receptionist#contact">Get a free demo</a>
                 <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-mobile" aria-label="Open menu"><span></span></button>
             </div>
         </div>
@@ -105,464 +44,112 @@
             <a href="index.html#services">Services</a>
             <a href="web-design.html">Web Design</a>
             <a href="security-cameras.html">Surveillance</a>
-            <a href="recovery.html">Call Recovery</a>
+            <a href="recovery.html">AI Receptionist</a>
             <a href="about.html">About</a>
-            <a href="partners.html">Partners</a>
-            <a href="index.html#pricing">Memberships</a>
             <a href="blog.html">Blog</a>
             <a href="/support" target="_blank" rel="noopener">Client Login</a>
-            <a href="index.html#contact">Contact</a>
+            <a href="index.html?service=ai-receptionist#contact">Get a free demo</a>
         </nav>
     </header>
-    <button id="mobile-menu-button" type="button" hidden></button>
-    <div id="mobile-menu" hidden></div>
 
-    <main id="main" class="pt-24">
-        <!-- Hero Section -->
-        <section class="relative py-32 flex items-center justify-center text-center overflow-hidden bg-dark-card">
-             <!-- Background Image (Consistent with site style) -->
-             <div class="absolute inset-0 z-0">
-                <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=2032&auto=format&fit=crop" alt="Office Busy Phone" class="w-full h-full object-cover">
-                <div class="absolute inset-0 bg-dark-bg/90 mix-blend-multiply"></div>
-                <div class="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-transparent"></div>
-             </div>
-             
-            <div class="relative z-10 p-6 max-w-5xl">
-                <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight tracking-tighter uppercase drop-shadow-2xl animate-fade-in-up">
-                    Stop Losing <br>Emergency Calls.
-                </h1>
-                <p class="mt-6 text-lg md:text-xl text-gray-300 max-w-3xl mx-auto font-medium animate-fade-in-up" style="animation-delay: 0.1s;">
-                    Built for <span class="text-white">Restoration, HVAC, Plumbing, and Electrical</span>. When you miss a call, we instantly text back, qualify the job, and reserve a priority service window.
+    <main id="main">
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div>
+                    <p class="eyebrow">AI Receptionist</p>
+                    <h1>Every missed call is a job going to the next guy on Google.</h1>
+                    <p class="lede">This answers every one, day or night. When you can't pick up, the call forwards to an AI receptionist that answers as your business, 24/7.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="index.html?service=ai-receptionist#contact">Get a free demo</a>
+                        <a class="btn btn-secondary" href="web-design.html">Pair it with a website</a>
+                    </div>
+                </div>
+                <aside class="hero-panel">
+                    <h2>Hear it for yourself</h2>
+                    <p>Every prospect can get a free demo number that answers as their own business. Call it and hear what your customers would hear.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="eyebrow">What it does</p>
+                    <h2>A real answer when the phone rings and nobody can grab it.</h2>
+                </div>
+                <div class="grid-3">
+                    <article class="card">
+                        <h3>Answers as your business</h3>
+                        <p>The caller hears your business, not a generic mailbox. It works day or night, including after hours and weekends.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Takes the details</h3>
+                        <p>It asks for the caller's name, number, what they need, and how urgent it is.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Flags emergencies</h3>
+                        <p>Urgent calls are marked so you can see what needs attention first.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Emails you a summary</h3>
+                        <p>Within a minute, the owner gets an email summary of the call.</p>
+                    </article>
+                    <article class="card">
+                        <h3>No app needed</h3>
+                        <p>Your team does not have to learn another app to start using it.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Live the same day</h3>
+                        <p>Once we have your business details, the receptionist can be answering the same day.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap grid-2">
+                <article class="card">
+                    <h2>Who it helps</h2>
+                    <p>Local service businesses that miss calls while they are on a job, with a customer, or closed for the night. Restoration, HVAC, plumbing, electrical, and similar trades lose work when the phone goes unanswered.</p>
+                </article>
+                <article class="card">
+                    <h2>Works well with a website</h2>
+                    <p>A clear website helps people find you. The AI Receptionist makes sure the call gets answered after they do. Ask for a free demo of either one, or both.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="index.html?service=ai-receptionist#contact">Get a free demo</a>
+                        <a class="btn btn-secondary" href="index.html?service=web-design#contact">Get a free website quote</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="wrap" style="max-width:720px;">
+                <div class="section-head">
+                    <h2>Request your free demo number</h2>
+                    <p class="lede">Tell us the business name and we will set up a demo number that answers as your business. Call it and hear what your customers would hear.</p>
+                </div>
+                <p style="text-align:center;">
+                    <a class="btn btn-primary" href="index.html?service=ai-receptionist#contact">Get a free demo</a>
                 </p>
-                <div class="mt-10 flex flex-col sm:flex-row justify-center items-center gap-6 animate-fade-in-up" style="animation-delay: 0.2s;">
-                    <a href="#assessment" class="bg-brand-blue text-dark-bg font-black px-10 py-4 rounded-sm shadow-xl hover:brightness-110 transition-all uppercase tracking-widest text-sm">
-                        Get a Free Missed-Call Scan
-                    </a>
-                    <a href="#assessment" class="text-gray-400 font-bold uppercase tracking-widest text-xs hover:text-white transition-colors border-b border-transparent hover:border-white pb-1">
-                        Or start a 7-day recovery sprint &rarr;
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- The Problem -->
-        <section class="py-24 border-b border-industrial-border">
-            <div class="container mx-auto px-6">
-                <div class="grid lg:grid-cols-2 gap-16 items-center animated-section">
-                    <div>
-                        <h2 class="text-4xl md:text-5xl font-black text-white uppercase tracking-tighter leading-none mb-6">
-                            The Revenue Leak
-                        </h2>
-                        <div class="w-20 h-1 bg-brand-blue mb-8"></div>
-                        <div class="space-y-6 text-lg text-gray-400 leading-relaxed">
-                            <p>
-                                Emergency callers don’t leave voicemails. They hang up and call the next listing on Google. 
-                            </p>
-                            <p>
-                                <strong class="text-white">Speed-to-lead is the only metric that matters.</strong>
-                            </p>
-                            <p>
-                                Every missed call during a job, after hours, or while the office is busy is a direct donation to your competitor's bottom line.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="glass-card p-10 border-l-4 border-brand-blue">
-                        <div class="flex items-center gap-4 mb-6">
-                            <div class="bg-brand-blue/10 p-3 rounded-full text-brand-blue">
-                                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                                </svg>
-                            </div>
-                            <h4 class="text-brand-blue font-bold uppercase tracking-widest text-sm">Market Reality</h4>
-                        </div>
-                        <p class="text-4xl lg:text-5xl font-black text-white mb-2">67%</p>
-                        <p class="text-gray-400 font-medium mb-8">of customers hang up if their call isn't answered immediately. They rarely call back.</p>
-                        <ul class="space-y-6">
-                            <li class="flex items-center text-sm text-gray-300">
-                                <span class="text-brand-blue mr-3">✓</span> No new software for your team
-                            </li>
-                            <li class="flex items-start text-sm text-gray-300">
-                                <span class="text-brand-blue mr-3 mt-1">✓</span>
-                                <div>
-                                    <strong class="text-white block mb-1">Works with Housecall Pro / ServiceTitan</strong>
-                                    <span class="text-xs text-gray-400 leading-relaxed block">We don’t replace your system. We recover missed calls and deliver booked service windows + qualified details your dispatcher can drop into HCP/ST fast.</span>
-                                </div>
-                            </li>
-                            <li class="flex items-center text-sm text-gray-300">
-                                <span class="text-brand-blue mr-3">✓</span> You only pay for real results
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Missed Call Loss Calculator -->
-        <section id="calculator" class="py-24 bg-dark-bg border-b border-industrial-border relative overflow-hidden">
-            <!-- Background element -->
-            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-blue/5 rounded-full blur-3xl pointer-events-none"></div>
-
-            <div class="container mx-auto px-6 relative z-10">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl md:text-4xl font-black text-white uppercase tracking-tighter">Missed Call Loss Calculator</h2>
-                    <p class="text-gray-400 mt-4">Plug in your numbers. See what you're leaving on the table.</p>
-                </div>
-
-                <div class="grid lg:grid-cols-12 gap-12 max-w-6xl mx-auto items-start">
-                    <!-- Inputs (Left) -->
-                    <div class="lg:col-span-5 space-y-10">
-                        <!-- Input 1: Missed Calls -->
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <label class="text-xs font-black text-gray-400 uppercase tracking-widest">Missed Calls / Week</label>
-                                <span id="display-calls" class="text-brand-blue font-mono font-bold text-lg">10</span>
-                            </div>
-                            <input type="range" id="input-calls" min="0" max="60" value="10" step="1" class="w-full">
-                        </div>
-
-                        <!-- Input 2: Recovery Rate -->
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <label class="text-xs font-black text-gray-400 uppercase tracking-widest">Recovery Rate</label>
-                                <span id="display-rate" class="text-brand-blue font-mono font-bold text-lg">30%</span>
-                            </div>
-                            <input type="range" id="input-rate" min="10" max="60" value="30" step="5" class="w-full">
-                            <p class="text-[10px] text-gray-500 mt-2 font-medium">Most service companies recover 20–40% quickly.</p>
-                        </div>
-
-                        <!-- Input 3: Job Value -->
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <label class="text-xs font-black text-gray-400 uppercase tracking-widest">Avg. First Job Value</label>
-                                <span id="display-value" class="text-brand-blue font-mono font-bold text-lg">$600</span>
-                            </div>
-                            <input type="range" id="input-value" min="100" max="5000" value="600" step="50" class="w-full mb-4">
-                            
-                            <!-- Presets -->
-                            <div class="grid grid-cols-4 gap-2">
-                                <button class="preset-btn bg-dark-card border border-industrial-border text-[10px] text-gray-400 py-2 rounded hover:border-brand-blue hover:text-white transition-all font-bold" data-value="2500">Restoration</button>
-                                <button class="preset-btn bg-dark-card border border-industrial-border text-[10px] text-gray-400 py-2 rounded hover:border-brand-blue hover:text-white transition-all font-bold" data-value="600">HVAC</button>
-                                <button class="preset-btn bg-dark-card border border-industrial-border text-[10px] text-gray-400 py-2 rounded hover:border-brand-blue hover:text-white transition-all font-bold" data-value="500">Plumbing</button>
-                                <button class="preset-btn bg-dark-card border border-industrial-border text-[10px] text-gray-400 py-2 rounded hover:border-brand-blue hover:text-white transition-all font-bold" data-value="450">Electric</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Results (Right) -->
-                    <div class="lg:col-span-7">
-                        <div class="glass-card p-8 md:p-12 border border-brand-blue/30 relative rounded-xl">
-                            <!-- Report Card Header -->
-                            <div class="flex items-center justify-between border-b border-industrial-border pb-6 mb-6">
-                                <h4 class="text-white font-black uppercase tracking-tighter text-lg">Potential Recovery</h4>
-                                <div class="bg-brand-blue/10 text-brand-blue px-3 py-1 rounded text-[10px] font-black uppercase tracking-widest">Monthly Impact</div>
-                            </div>
-
-                            <!-- Main Number -->
-                            <div class="text-center mb-8">
-                                <div id="result-monthly" class="text-6xl md:text-7xl font-black text-white tracking-tighter mb-2">$0</div>
-                                <p class="text-gray-400 text-sm uppercase tracking-widest font-bold">Recovered / Month</p>
-                            </div>
-
-                            <!-- Breakdown Grid -->
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-6 mb-8 text-center">
-                                <div>
-                                    <p class="text-[10px] text-gray-500 uppercase font-black tracking-widest mb-1">Bookings / Wk</p>
-                                    <p id="result-bookings-week" class="text-xl font-bold text-white font-mono">0</p>
-                                </div>
-                                <div>
-                                    <p class="text-[10px] text-gray-500 uppercase font-black tracking-widest mb-1">Revenue / Wk</p>
-                                    <p id="result-revenue-week" class="text-xl font-bold text-white font-mono">$0</p>
-                                </div>
-                                <div class="col-span-2 md:col-span-1 border-t md:border-t-0 md:border-l border-industrial-border pt-4 md:pt-0">
-                                    <p class="text-[10px] text-gray-500 uppercase font-black tracking-widest mb-1">Revenue / Yr</p>
-                                    <p id="result-revenue-year" class="text-xl font-bold text-brand-blue font-mono">$0</p>
-                                </div>
-                            </div>
-
-                            <!-- The Punch -->
-                            <div class="bg-dark-bg/50 rounded p-6 text-center mb-8 border border-industrial-border">
-                                <p id="result-daily-loss" class="text-white font-bold text-sm mb-2">This is ~$0/day in missed revenue.</p>
-                                <p id="result-comparison" class="text-brand-blue font-black uppercase tracking-wide text-xs mb-4">If this is even close, Pro pays for itself.</p>
-                                
-                                <!-- Dynamic Breakdown -->
-                                <div id="result-math-breakdown" class="text-xs font-mono text-gray-400 border-t border-industrial-border pt-3 mt-3">
-                                    <!-- Populated by JS -->
-                                </div>
-
-                                <p class="text-[10px] text-gray-500 mt-4 italic">"Most owners don’t have a lead problem. They have a missed call problem."</p>
-                            </div>
-
-                            <!-- CTAs -->
-                            <div class="text-center space-y-4">
-                                <a href="#assessment" class="block w-full bg-brand-blue text-dark-bg font-black py-4 uppercase tracking-[0.2em] text-xs hover:brightness-110 transition-all shadow-lg rounded-sm">
-                                    Book My Free 10-Minute Missed-Call Scan
-                                </a>
-                                <p class="text-[10px] text-gray-500 font-medium">No obligation. We’ll tell you if this won’t pencil.</p>
-                                
-                                <a href="#assessment" class="inline-block text-gray-400 font-bold uppercase tracking-widest text-[10px] hover:text-white border-b border-transparent hover:border-white transition-all pb-1">
-                                    Start the 7-Day Recovery Sprint
-                                </a>
-                            </div>
-                        </div>
-                        <p class="text-center text-[10px] text-gray-600 mt-6 max-w-lg mx-auto">
-                            Estimates only. Results depend on call volume, service area, and how quickly your team confirms jobs.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- How It Works -->
-        <section class="py-24 bg-dark-card border-b border-industrial-border">
-            <div class="container mx-auto px-6">
-                <div class="text-center mb-16 animated-section">
-                    <h2 class="text-4xl md:text-5xl font-black text-white uppercase tracking-tighter">Instant Recovery Protocol</h2>
-                </div>
-                
-                <div class="grid lg:grid-cols-3 gap-8 animated-section">
-                    <!-- Step 1 -->
-                    <div class="glass-card p-8 rounded-xl flex flex-col items-center text-center">
-                        <div class="text-5xl font-black text-gray-700 mb-6">01</div>
-                        <h4 class="text-xl font-bold text-white uppercase tracking-tight mb-4">The Missed Call</h4>
-                        <p class="text-gray-400 text-sm leading-relaxed">
-                            Whether it's 2 AM or your office manager is tied up. The call goes unanswered.
-                        </p>
-                    </div>
-
-                    <!-- Step 2 -->
-                    <div class="glass-card p-8 rounded-xl flex flex-col items-center text-center border-2 border-brand-blue relative">
-                         <div class="absolute top-0 -translate-y-1/2 bg-brand-blue text-dark-bg px-4 py-1 text-[10px] font-black uppercase tracking-widest rounded-full">Automated Action</div>
-                        <div class="text-5xl font-black text-brand-blue mb-6">02</div>
-                        <h4 class="text-xl font-bold text-white uppercase tracking-tight mb-4">Instant Text Outreach</h4>
-                        <p class="text-gray-400 text-sm leading-relaxed">
-                            Within <span class="text-white font-bold">60 seconds</span>, we text them back. We qualify the emergency and capture details.
-                        </p>
-                    </div>
-
-                    <!-- Step 3 -->
-                    <div class="glass-card p-8 rounded-xl flex flex-col items-center text-center">
-                        <div class="text-5xl font-black text-gray-700 mb-6">03</div>
-                        <h4 class="text-xl font-bold text-white uppercase tracking-tight mb-4">Priority Window Secured</h4>
-                        <p class="text-gray-400 text-sm leading-relaxed">
-                            The customer books a <span class="text-brand-blue font-bold">Priority Service Window</span>. You get the alert. The job is saved.
-                        </p>
-                    </div>
-                </div>
-                
-                <div class="mt-12 text-center animated-section">
-                     <p class="text-sm text-gray-400 font-mono border border-industrial-border inline-block px-4 py-2 rounded">
-                        "We reserve priority service windows — not exact technician arrival times."
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Positioning -->
-        <section class="py-24 border-b border-industrial-border">
-            <div class="container mx-auto px-6">
-                <div class="max-w-4xl mx-auto animated-section">
-                    <div class="text-center mb-16">
-                        <h2 class="text-3xl md:text-4xl font-black text-white uppercase tracking-tighter mb-4">Not Another "Tool"</h2>
-                        <p class="text-gray-400">Most solutions are just software you have to manage. We are different.</p>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-industrial-border border border-industrial-border">
-                        <!-- What We Are Not -->
-                        <div class="bg-dark-bg p-10">
-                            <h4 class="text-gray-500 font-black uppercase tracking-widest text-xs mb-6">What We Are NOT</h4>
-                            <ul class="space-y-4">
-                                <li class="flex items-center gap-3 text-gray-500 font-mono text-xs uppercase font-bold">
-                                    <span class="text-red-500">✕</span> A Call Center
-                                </li>
-                                <li class="flex items-center gap-3 text-gray-500 font-mono text-xs uppercase font-bold">
-                                    <span class="text-red-500">✕</span> A Generic CRM
-                                </li>
-                                <li class="flex items-center gap-3 text-gray-500 font-mono text-xs uppercase font-bold">
-                                    <span class="text-red-500">✕</span> An Answering Service
-                                </li>
-                                <li class="flex items-center gap-3 text-gray-500 font-mono text-xs uppercase font-bold">
-                                    <span class="text-red-500">✕</span> Office staff "trying their best"
-                                </li>
-                            </ul>
-                        </div>
-                        
-                        <!-- What We Are -->
-                        <div class="bg-dark-card p-10">
-                            <h4 class="text-brand-blue font-black uppercase tracking-widest text-xs mb-6">What Caprock IS</h4>
-                            <ul class="space-y-4">
-                                <li class="flex items-center gap-3 text-white font-mono text-xs uppercase font-bold">
-                                    <span class="text-brand-blue">✓</span> Agency-Managed (Done For You)
-                                </li>
-                                <li class="flex items-center gap-3 text-white font-mono text-xs uppercase font-bold">
-                                    <span class="text-brand-blue">✓</span> Performance Pricing Available
-                                </li>
-                                <li class="flex items-center gap-3 text-white font-mono text-xs uppercase font-bold">
-                                    <span class="text-brand-blue">✓</span> Built for URGENT trades
-                                </li>
-                                <li class="flex items-center gap-3 text-white font-mono text-xs uppercase font-bold">
-                                    <span class="text-brand-blue">✓</span> Designed to RECOVER lost demand
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Pricing -->
-        <section id="pricing" class="py-24 bg-dark-card border-b border-industrial-border">
-            <div class="container mx-auto px-6">
-                <div class="text-center mb-16 animated-section">
-                    <h2 class="text-4xl md:text-5xl font-black text-white uppercase tracking-tighter">Performance Pricing</h2>
-                    <p class="text-gray-400 mt-4">Transparent. Scalable. Industrial-Strength.</p>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto animated-section">
-                    <!-- Starter -->
-                    <div class="glass-card p-8 flex flex-col border border-industrial-border">
-                        <h3 class="text-xl font-black text-white uppercase tracking-tighter mb-2">Starter</h3>
-                        <div class="mb-6"><span class="text-3xl font-bold text-white">$299</span><span class="text-xs text-gray-500 font-bold uppercase">/mo</span></div>
-                        <ul class="space-y-3 text-xs font-bold text-gray-400 uppercase tracking-widest mb-8 flex-grow">
-                            <li class="flex gap-2"><span class="text-brand-blue">✓</span> Missed-call text-back</li>
-                            <li class="flex gap-2"><span class="text-brand-blue">✓</span> Basic Qualification</li>
-                            <li class="flex gap-2"><span class="text-brand-blue">✓</span> Office Notification</li>
-                            <li class="flex gap-2"><span class="text-brand-blue">✓</span> Weekly Report</li>
-                        </ul>
-                        <a href="#assessment" class="block w-full text-center py-3 border border-industrial-border text-white text-xs font-black uppercase tracking-widest hover:bg-industrial-border transition-all">Select</a>
-                    </div>
-
-                    <!-- Pro -->
-                    <div class="glass-card p-8 flex flex-col border-2 border-brand-blue relative bg-brand-blue/5 transform hover:-translate-y-2 transition-transform duration-300">
-                        <div class="absolute top-0 right-0 bg-brand-blue text-dark-bg px-3 py-1 text-[9px] font-black uppercase tracking-widest">Popular</div>
-                        <h3 class="text-xl font-black text-white uppercase tracking-tighter mb-2">Pro</h3>
-                        <div class="mb-6"><span class="text-3xl font-bold text-white">$499</span><span class="text-xs text-gray-500 font-bold uppercase">/mo</span></div>
-                        <ul class="space-y-3 text-xs font-bold text-gray-300 uppercase tracking-widest mb-8 flex-grow">
-                            <li class="flex gap-2 text-white"><span class="text-brand-blue">✓</span> Everything in Starter</li>
-                            <li class="flex gap-2"><span class="text-brand-blue">✓</span> Booking Automation</li>
-                            <li class="flex gap-2"><span class="text-brand-blue">✓</span> Customer Confirmations</li>
-                            <li class="flex gap-2"><span class="text-brand-blue">✓</span> Better Reporting</li>
-                        </ul>
-                        <a href="#assessment" class="block w-full text-center py-3 bg-brand-blue text-dark-bg text-xs font-black uppercase tracking-widest hover:brightness-110 transition-all">Select</a>
-                    </div>
-
-                    <!-- Max -->
-                    <div class="glass-card p-8 flex flex-col border border-industrial-border">
-                        <h3 class="text-xl font-black text-white uppercase tracking-tighter mb-2">Max</h3>
-                        <div class="mb-6"><span class="text-3xl font-bold text-white">$799</span><span class="text-xs text-gray-500 font-bold uppercase">/mo</span></div>
-                        <ul class="space-y-3 text-xs font-bold text-gray-400 uppercase tracking-widest mb-8 flex-grow">
-                            <li class="flex gap-2 text-white"><span class="text-brand-blue">✓</span> Everything in Pro</li>
-                            <li class="flex gap-2"><span class="text-brand-blue">✓</span> After-Hours Logic</li>
-                            <li class="flex gap-2"><span class="text-brand-blue">✓</span> Emergency Escalation</li>
-                            <li class="flex gap-2"><span class="text-brand-blue">✓</span> Advanced Routing</li>
-                        </ul>
-                        <a href="#assessment" class="block w-full text-center py-3 border border-industrial-border text-white text-xs font-black uppercase tracking-widest hover:bg-industrial-border transition-all">Select</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Policies -->
-        <section class="py-20 border-b border-industrial-border">
-            <div class="container mx-auto px-6 max-w-4xl">
-                <div class="glass-card p-8 border-l-4 border-gray-600 animated-section">
-                    <h3 class="text-xl font-black text-white uppercase tracking-tighter mb-6">Fair Policies</h3>
-                    <div class="grid md:grid-cols-2 gap-x-12 gap-y-4 text-xs font-mono font-bold uppercase tracking-widest text-gray-400">
-                        <p class="flex items-center gap-2"><span class="text-gray-600">■</span> Same-week reschedules allowed</p>
-                        <p class="flex items-center gap-2"><span class="text-gray-600">■</span> No-shows count as bookings</p>
-                        <p class="flex items-center gap-2"><span class="text-gray-600">■</span> Late cancellations billed fairly</p>
-                        <p class="flex items-center gap-2"><span class="text-gray-600">■</span> One waived late cancel per week</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Who This Is For -->
-        <section class="py-24 bg-dark-bg border-b border-industrial-border">
-             <div class="container mx-auto px-6">
-                <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto animated-section">
-                    <!-- For -->
-                    <div class="p-8 border border-brand-blue/20 bg-brand-blue/5 rounded-sm">
-                        <h3 class="text-lg font-black text-brand-blue uppercase tracking-widest mb-6">Who This IS For</h3>
-                        <ul class="space-y-4">
-                            <li class="flex items-start gap-3">
-                                <span class="text-brand-blue mt-0.5">✓</span>
-                                <span class="text-sm text-gray-300 font-medium">Busy service businesses overwhelmed by calls.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-brand-blue mt-0.5">✓</span>
-                                <span class="text-sm text-gray-300 font-medium">Owners tired of losing jobs after hours or on weekends.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-brand-blue mt-0.5">✓</span>
-                                <span class="text-sm text-gray-300 font-medium">Companies that want fewer dropped balls and more revenue.</span>
-                            </li>
-                        </ul>
-                    </div>
-                    
-                    <!-- Not For -->
-                    <div class="p-8 border border-industrial-border bg-dark-card rounded-sm opacity-80">
-                        <h3 class="text-lg font-black text-gray-500 uppercase tracking-widest mb-6">Who This Is NOT For</h3>
-                        <ul class="space-y-4">
-                            <li class="flex items-start gap-3">
-                                <span class="text-gray-600 mt-0.5">✕</span>
-                                <span class="text-sm text-gray-500 font-medium">Companies that "never" miss a call.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-gray-600 mt-0.5">✕</span>
-                                <span class="text-sm text-gray-500 font-medium">Businesses that want to tinker with automation settings daily.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-gray-600 mt-0.5">✕</span>
-                                <span class="text-sm text-gray-500 font-medium">People allergic to accountability.</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Final CTA -->
-        <section id="assessment" class="py-24 bg-dark-card">
-            <div class="container mx-auto px-6 max-w-4xl">
-                <div class="text-center mb-12 animated-section">
-                    <h2 class="text-4xl md:text-5xl font-black text-white uppercase tracking-tighter leading-none mb-6">
-                        Stop the Leak.
-                    </h2>
-                    <p class="text-lg text-gray-400 font-medium">
-                        No obligation. No software install. No long-term contract. <br>
-                        Just a 10-minute scan to see how much revenue you're leaving on the table.
-                    </p>
-                </div>
-
-                <!-- Netlify Form -->
-                <div class="glass-card p-10 lg:p-16 border border-industrial-border rounded-sm shadow-2xl animated-section">
-                    <form name="recovery-lead" method="POST" data-netlify="true" action="/thank-you.html" class="space-y-6">
+                <div class="card form-card" style="margin-top:28px;">
+                    <form name="recovery-lead" method="POST" data-netlify="true" action="/thank-you.html">
                         <input type="hidden" name="form-name" value="recovery-lead">
-                        <input type="hidden" name="subject" value="New Missed-Call Recovery Scan Request">
-                        
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            <div class="space-y-2">
-                                <label class="text-[10px] font-black text-gray-500 uppercase tracking-widest ml-1">Owner Name</label>
-                                <input type="text" name="name" required class="w-full bg-dark-bg border border-industrial-border p-4 text-sm font-mono text-white focus:border-brand-blue outline-none rounded-sm transition-all font-bold placeholder-gray-600" placeholder="FULL NAME">
+                        <input type="hidden" name="subject" value="AI Receptionist free demo request">
+                        <div class="form-grid">
+                            <div>
+                                <label for="name">Your name</label>
+                                <input id="name" type="text" name="name" required>
                             </div>
-                            <div class="space-y-2">
-                                <label class="text-[10px] font-black text-gray-500 uppercase tracking-widest ml-1">Mobile Number</label>
-                                <input type="tel" name="phone" required class="w-full bg-dark-bg border border-industrial-border p-4 text-sm font-mono text-white focus:border-brand-blue outline-none rounded-sm transition-all font-bold placeholder-gray-600" placeholder="(806) 555-0123">
+                            <div>
+                                <label for="phone">Phone</label>
+                                <input id="phone" type="tel" name="phone" required>
                             </div>
-                        </div>
-                        
-                        <div class="space-y-2">
-                            <label class="text-[10px] font-black text-gray-500 uppercase tracking-widest ml-1">Company / Trade</label>
-                            <input type="text" name="company" required class="w-full bg-dark-bg border border-industrial-border p-4 text-sm font-mono text-white focus:border-brand-blue outline-none rounded-sm transition-all font-bold placeholder-gray-600" placeholder="Ex: Panhandle Plumbing">
-                        </div>
-
-                        <div class="pt-4">
-                            <button type="submit" class="w-full bg-brand-blue text-dark-bg font-black py-5 uppercase tracking-[0.2em] text-sm hover:brightness-110 transition-all shadow-lg">
-                                Book My Free Missed-Call Scan
-                            </button>
-                            <p class="text-center text-[10px] text-gray-600 mt-4 uppercase font-bold tracking-widest">
-                                <span class="text-brand-blue">🔒</span> Secure 256-Bit Submission
-                            </p>
+                            <div>
+                                <label for="company">Business name</label>
+                                <input id="company" type="text" name="company" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Get a free demo</button>
                         </div>
                     </form>
                 </div>
@@ -570,162 +157,38 @@
         </section>
     </main>
 
-    <!-- Footer -->
-        <footer class="site-footer">
+    <footer class="site-footer">
         <div class="wrap footer-grid">
             <div>
                 <a class="footer-logo" href="/">
                     <img src="caprock logo transparent BG 2.png" alt="Caprock Tech" width="929" height="202">
                 </a>
                 <p>Your strategic technology partner in the Texas Panhandle.</p>
-                <p><a href="https://www.facebook.com/caprocktech/" target="_blank" rel="noopener noreferrer">Facebook</a> | <a href="https://www.linkedin.com/company/caprocktech" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
             </div>
             <div>
                 <h3>Services</h3>
                 <p><a href="index.html#pricing">Managed IT</a></p>
                 <p><a href="web-design.html">Web design</a></p>
                 <p><a href="security-cameras.html">Surveillance</a></p>
-                <p><a href="recovery.html">Call recovery</a></p>
+                <p><a href="recovery.html">AI Receptionist</a></p>
             </div>
             <div>
                 <h3>Company</h3>
                 <p><a href="about.html">About</a></p>
                 <p><a href="partners.html">Partners</a></p>
                 <p><a href="blog.html">Blog</a></p>
-                <p><a href="onboarding.html">Onboarding</a></p>
             </div>
             <div>
                 <h3>Contact</h3>
                 <p>Amarillo, Texas</p>
                 <p><a href="tel:806-400-6842">(806) 400-6842</a></p>
                 <p><a href="mailto:info@caprocktech.com">info@caprocktech.com</a></p>
-                <p><a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a> | <a href="sms-disclosure.html">SMS</a></p>
             </div>
         </div>
         <div class="wrap footer-bottom">
             <p>&copy; <span id="year">2027</span> Caprock Technology Group, LLC. Amarillo, Texas.</p>
         </div>
     </footer>
-
-    <script>
-        const header = document.getElementById('header');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 10) { header.classList.add('glass-card'); } else { header.classList.remove('glass-card'); }
-        });
-
-        const mobileMenuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-        mobileMenuButton.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
-        
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) { entry.target.classList.add('is-visible'); }
-            });
-        }, { threshold: 0.1 });
-        document.querySelectorAll('.animated-section').forEach(section => { observer.observe(section); });
-
-        // Calculator Logic
-        const inputCalls = document.getElementById('input-calls');
-        const inputRate = document.getElementById('input-rate');
-        const inputValue = document.getElementById('input-value');
-        
-        const displayCalls = document.getElementById('display-calls');
-        const displayRate = document.getElementById('display-rate');
-        const displayValue = document.getElementById('display-value');
-        
-        const resMonthly = document.getElementById('result-monthly');
-        const resBookingsWk = document.getElementById('result-bookings-week');
-        const resRevWk = document.getElementById('result-revenue-week');
-        const resRevYr = document.getElementById('result-revenue-year');
-        const resDailyLoss = document.getElementById('result-daily-loss');
-        const resComparison = document.getElementById('result-comparison');
-        
-        const presets = document.querySelectorAll('.preset-btn');
-
-        function formatCurrency(num) {
-            return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(num);
-        }
-
-        function calculate() {
-            const missed = parseInt(inputCalls.value);
-            const rate = parseInt(inputRate.value) / 100;
-            const avg = parseInt(inputValue.value);
-
-            // Update displays
-            displayCalls.textContent = missed;
-            displayRate.textContent = (rate * 100) + '%';
-            displayValue.textContent = formatCurrency(avg);
-
-            // Calculations
-            const recBookingsWeek = missed * rate;
-            const recRevenueWeek = recBookingsWeek * avg;
-            const recRevenueMonth = recRevenueWeek * 4.33;
-            const recRevenueYear = recRevenueMonth * 12;
-            const dailyLoss = recRevenueMonth / 30;
-
-            // Rounding
-            resBookingsWk.textContent = recBookingsWeek.toFixed(1);
-            resRevWk.textContent = formatCurrency(Math.round(recRevenueWeek / 10) * 10);
-            resMonthly.textContent = formatCurrency(Math.round(recRevenueMonth / 10) * 10);
-            resRevYr.textContent = formatCurrency(Math.round(recRevenueYear / 10) * 10);
-            
-            // Comparison Logic
-            const roundedDaily = Math.round(dailyLoss / 5) * 5;
-            resDailyLoss.textContent = `This is ~${formatCurrency(roundedDaily)}/day in missed revenue.`;
-
-            let msg = "";
-            let msgClass = "text-brand-blue font-black uppercase tracking-wide text-xs mb-4"; // Default style
-
-            if (recRevenueMonth < 299) {
-                msg = "Based on these numbers, this may not be worth paying for — the scan will confirm in 10 minutes.";
-                msgClass = "text-gray-400 font-bold uppercase tracking-wide text-xs mb-4";
-            } else if (recRevenueMonth < 499) {
-                msg = "If this is even close, you’re losing more than the Starter plan costs every month.";
-            } else if (recRevenueMonth < 799) {
-                msg = "If this is even close, one recovered job covers Pro — everything after that is upside.";
-            } else if (recRevenueMonth < 2500) {
-                msg = "If this is even close, Max pays for itself quickly — and keeps missed calls from leaking to competitors.";
-            } else {
-                msg = "If this is even close, you’re losing thousands per month from missed calls. This system is designed to stop that.";
-            }
-            
-            resComparison.textContent = msg;
-            resComparison.className = msgClass;
-
-            // Math Breakdown
-            const difference = recRevenueMonth - 799;
-            const mathHtml = `
-                <div class="flex justify-between items-center mb-1">
-                    <span>Estimated recovered:</span>
-                    <span class="text-white">${formatCurrency(Math.round(recRevenueMonth))} /mo</span>
-                </div>
-                <div class="flex justify-between items-center mb-1">
-                    <span>Max plan cost:</span>
-                    <span class="text-white">$799 /mo</span>
-                </div>
-                <div class="flex justify-between items-center border-t border-industrial-border mt-2 pt-2">
-                    <span class="text-brand-blue font-bold uppercase">Net Difference:</span>
-                    <span class="text-brand-blue font-black text-sm">${difference > 0 ? '+' : ''}${formatCurrency(Math.round(difference))} /mo</span>
-                </div>
-            `;
-            document.getElementById('result-math-breakdown').innerHTML = mathHtml;
-        }
-
-        // Event Listeners
-        if(inputCalls) {
-            [inputCalls, inputRate, inputValue].forEach(el => {
-                el.addEventListener('input', calculate);
-            });
-            presets.forEach(btn => {
-                btn.addEventListener('click', (e) => {
-                    inputValue.value = e.target.dataset.value;
-                    calculate();
-                });
-            });
-            // Init
-            calculate();
-        }
-    </script>
     <script src="site.js"></script>
     <script src="chat-widget.js"></script>
 </body>

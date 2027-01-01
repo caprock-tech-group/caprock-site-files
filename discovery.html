@@ -62,7 +62,7 @@
             <div id="pdf-render">
                 <div style="border-bottom: 5px solid #10b981; padding-bottom: 15px; margin-bottom: 25px;">
                     <h1 style="margin:0; font-size: 26px; color: #0f172a; font-family: sans-serif; font-weight: 900;">CAPROCK TECHNOLOGY GROUP</h1>
-                    <h2 style="margin:0; font-size: 11px; color: #64748b; text-transform: uppercase; letter-spacing: 2px; font-weight: bold;">Strategic Revenue Recovery Analysis</h2>
+                    <h2 style="margin:0; font-size: 11px; color: #64748b; text-transform: uppercase; letter-spacing: 2px; font-weight: bold;">AI Receptionist Review</h2>
                 </div>
 
                 <div style="margin-bottom: 20px; font-size: 13px;">
@@ -89,33 +89,23 @@
                 <table style="width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 12px; font-family: sans-serif;">
                     <tr style="background: #1e293b; color: white;">
                         <th style="padding: 12px; text-align: left;">LEVEL</th>
-                        <th style="padding: 12px; text-align: left;">RECOVERY CAPABILITY</th>
-                        <th style="padding: 12px; text-align: center;">MONTHLY</th>
+                        <th style="padding: 12px; text-align: left;">WHAT IT DOES</th>
+                        <th style="padding: 12px; text-align: center;">NEXT STEP</th>
                     </tr>
                     <tr>
-                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0;"><strong>Starter</strong></td>
-                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0;">Instant Text-Back + Qualification + Notification</td>
-                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0; text-align: center; font-weight: bold;">$299</td>
-                    </tr>
-                    <tr style="background: #f0fdf4;">
-                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0;"><strong>Pro (Recommended)</strong></td>
-                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0;">Starter + <strong>Automated Service Window Booking</strong></td>
-                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight:900;">$499</td>
-                    </tr>
-                    <tr>
-                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0;"><strong>Max</strong></td>
-                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0;">Full Pro Suite + Elite After-Hours & Emergency Routing</td>
-                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0; text-align: center; font-weight: bold;">$799</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0;"><strong>AI Receptionist</strong></td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0;">Answers as the business, takes caller details, flags emergencies, and emails a summary</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0; text-align: center; font-weight: bold;">Free demo</td>
                     </tr>
                 </table>
 
                 <div style="margin-top: 30px; padding: 25px; background: #10b981; color: white; border-radius: 8px; text-align: center;">
                     <div style="font-size: 15px; font-weight: 900; letter-spacing: 2px;">THE RECLAIMING FACTOR</div>
-                    <p style="font-size: 13px; margin: 8px 0 0 0; opacity: 0.95;">An investment of <span style="font-weight: 900;">$499</span> secures approximately <span id="pdf-benefit" style="font-weight: 900;">$0</span> in monthly revenue currently lost to competition.</p>
+                    <p style="font-size: 13px; margin: 8px 0 0 0; opacity: 0.95;">Missed calls currently put about <span id="pdf-benefit" style="font-weight: 900;">$0</span> a month at risk. A free demo lets the owner hear the receptionist answer as their business.</p>
                 </div>
 
                 <div style="margin-top: 40px; text-align: center; color: #94a3b8; font-size: 10px; font-family: sans-serif;">
-                    Amarillo, Texas | (806) 400-6842 | info@caprocktech.com | Standard Implementation: $499
+                    Amarillo, Texas | (806) 400-6842 | info@caprocktech.com | Free demo available
                 </div>
             </div>
         </div>
@@ -145,7 +135,7 @@
             const element = document.getElementById('pdf-render');
             const opt = {
                 margin: 0,
-                filename: 'Caprock-Analysis-' + (document.getElementById('bizName').value || 'Recovery') + '.pdf',
+                filename: 'Caprock-Analysis-' + (document.getElementById('bizName').value || 'Receptionist') + '.pdf',
                 image: { type: 'jpeg', quality: 1 },
                 html2canvas: { scale: 3, useCORS: true },
                 jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }

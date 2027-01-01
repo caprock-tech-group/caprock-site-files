@@ -29,6 +29,14 @@
     const contact = document.getElementById("contact");
     if (contact) contact.scrollIntoView({ behavior: "smooth" });
   }
+  if (service === "ai-receptionist") {
+    if (serviceField) serviceField.value = "AI Receptionist";
+    if (message && !message.value) {
+      message.value = "I would like a free demo number for the AI Receptionist that answers as my business.";
+    }
+    const contact = document.getElementById("contact");
+    if (contact) contact.scrollIntoView({ behavior: "smooth" });
+  }
 
   document.querySelectorAll(".animated-section").forEach(function (section) {
     section.classList.add("is-visible");
